@@ -1,7 +1,19 @@
+<<<<<<< HEAD
 import { Libre_Baskerville, Plus_Jakarta_Sans } from "next/font/google";
 import LoginForm from "@/components/login/LoginForm";
 import NetworkGraphic from "@/components/login/NetworkGraphic";
 import ChartsGraphic from "@/components/login/ChartsGraphic";
+=======
+import Sidebar from "@/components/(admin)/Sidebar";
+import TopHeader from "@/components/(admin)/TopHeader";
+import StatsRow from "@/components/(admin)/StatsRow";
+import RevenueChart from "@/components/(admin)/RevenueChart";
+import PopularCategories from "@/components/(admin)/PopularCategories";
+import PendingSessions from "@/components/(admin)/PendingSessions";
+import CourseQueue from "@/components/(admin)/CourseQueue";
+import ScheduleConflicts from "@/components/(admin)/ScheduleConflicts";
+import PlatformPerformance from "@/components/(admin)/PlatformPerformance";
+>>>>>>> 2136b242d250185395569f9cde22b67e5a8e8c40
 
 const display = Libre_Baskerville({
   subsets: ["latin"],
