@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "LearnHub Admin Dashboard",
-  description: "LearnHub Admin Dashboard",
+  title: "LearnHub",
+  description: "LearnHub Platform",
 };
 
 export default function RootLayout({
